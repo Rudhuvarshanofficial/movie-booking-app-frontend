@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #ffffff;
+  color: #18181b;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Reduce left & right margins/padding on Laptop L (>= 1140px / 1302px+) while preserving mobile/tablet layouts */
+@media (min-width: 1140px) {
+  .max-w-7xl,
+  .max-w-6xl {
+    max-width: min(96vw, 1520px);
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media print {
+  nav, footer, header, .no-print {
+    display: none !important;
+  }
+}
